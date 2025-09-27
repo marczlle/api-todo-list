@@ -16,7 +16,7 @@ Esta é uma API simples de tarefas (ToDo List) construída com Node.js, Express 
    cd to-do-list 
 
 2. Instale as dependências:
-    ```npm install
+    ```npm install```
 
 ## Rodando a API
 
@@ -33,8 +33,11 @@ Esta é uma API simples de tarefas (ToDo List) construída com Node.js, Express 
 ## Endpoints
 
 GET /tasks — Lista todas as tarefas
+
 POST /tasks — Cria uma nova tarefa ({ "title": "Ex README" })
+
 PUT /tasks/:id — Atualiza uma tarefa
+
 DELETE /tasks/:id — Remove uma tarefa
 
 ## Rodando os testes
