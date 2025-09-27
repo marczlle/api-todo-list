@@ -22,8 +22,6 @@ yarn.lock
 # ===================================
 # Database Files (SQLite)
 # ===================================
-database/
-.database/
 *.db
 *.sqlite
 *.sqlite3
