@@ -92,12 +92,6 @@ $RECYCLE.BIN/
 docker-compose.override.yml
 
 # ===================================
-# GitHub & CI/CD
-# ===================================
-.github/workflows/*.yml.bak
-.github/
-
-# ===================================
 # Temporary Files
 # ===================================
 tmp/
